@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fauget - Login</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="main-container">
+        <div class="content-side">
+            <div class="logo">
+                <span class="logo-icon">K</span> KUTS
+            </div>
+            <h1>Welcome<br>Back!</h1>
+            <p class="login-link">New user? <a href="index.html">Create Account</a></p>
+            <div class="divider"></div>
+            <p class="description">
+                Please enter your credentials to access your student dashboard and 
+                continue your journey with us.
+            </p>
+        </div>
+
+        <div class="form-side">
+            <div class="glass-card">
+                <h2>Login</h2>
+                <form id="loginForm">
+                    <div class="input-group">
+                        <label>EMAIL</label>
+                        <input type="email" placeholder="hello@abcd.com" required>
+                    </div>
+                    <div class="input-group">
+                        <label>PASSWORD</label>
+                        <input type="password" placeholder="************" required>
+                    </div>
+                    <button type="submit" class="signup-btn">Sign In</button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Simple alert jab login button click ho
+        document.getElementById('loginForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            alert("Logging in...");
+        });
+    </script>
+</body>
+</html>
